@@ -181,8 +181,8 @@ class AppPrefs(
         val useSoftCursor = switch(R.string.use_soft_cursor, USE_SOFT_CURSOR, true)
 
         val hideInputBar = switch(R.string.hide_input_bar, HIDE_INPUT_BAR, false)
-        val hideKeySymbol = switch(R.string.hide_key_symbol, HIDE_KEY_SYMBOL, false)
-        val hideKeyHint = switch(R.string.hide_key_hint, HIDE_KEY_HINT, false)
+        val hideKeySymbol = switch(R.string.hide_key_symbol, HIDE_KEY_SYMBOL, true)
+        val hideKeyHint = switch(R.string.hide_key_hint, HIDE_KEY_HINT, true)
 
         val soundOnKeyPress = switch(R.string.sound_on_keypress, SOUND_ON_KEYPRESS, false)
         val soundVolume = int(
@@ -372,7 +372,7 @@ class AppPrefs(
             const val USER_DB_MIGRATED = "profile_user_db_migrated"
         }
 
-        val dataStorageMode = enum(R.string.data_storage_mode, DATA_STORAGE_MODE, DataStorageMode.EXTERNAL_SYNC)
+        val dataStorageMode = enum(R.string.data_storage_mode, DATA_STORAGE_MODE, DataStorageMode.APP_STORAGE)
         val externalRimeTreeUri = string(EXTERNAL_RIME_TREE_URI, "")
         val externalRimeDisplayName = string(EXTERNAL_RIME_DISPLAY_NAME, "")
         val userDbMigrated = bool(USER_DB_MIGRATED, false)
